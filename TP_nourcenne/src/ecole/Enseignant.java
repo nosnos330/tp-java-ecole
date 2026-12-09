@@ -8,7 +8,7 @@ public class Enseignant extends Personne {
 		super(nom, prenom, email);
 		 this.specialite = specialite;
 	        this.nbHeures = nbHeures;
-		// TODO Auto-generated constructor stub
+		
 	}
 	 public String getSpecialite() {
 	        return specialite;
@@ -20,7 +20,7 @@ public class Enseignant extends Personne {
 
 	@Override
 	public String getRole() {
-		// TODO Auto-generated method stub
+		
 		return "Enseignant";
 	}
 	@Override

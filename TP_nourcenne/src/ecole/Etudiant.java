@@ -1,5 +1,4 @@
 package ecole;
-
 public class Etudiant extends Personne {
 	    private String matricule;
 	    private double[] notes;
@@ -10,12 +9,10 @@ public class Etudiant extends Personne {
         this.matricule = matricule;
         this.notes = new double[20]; 
         this.nbNotes = 0;
-		// TODO Auto-generated constructor stub
 	}
 	public String getMatricule() {
         return matricule;
     }
-
     public void ajouterNote(double note) {
         if (nbNotes < notes.length) {
             notes[nbNotes] = note;
@@ -24,7 +21,6 @@ public class Etudiant extends Personne {
             System.out.println("Tableau de notes plein !");
         }
     }
-
     public double calculerMoyenne() {
         if (nbNotes == 0) {
             return 0;
@@ -37,8 +33,7 @@ public class Etudiant extends Personne {
     }
 
 	@Override
-	public String getRole() {
-		// TODO Auto-generated method stub
+	public String getRole() {		
 		return "Etudiant";
 	}
 	@Override
